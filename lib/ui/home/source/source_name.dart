@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../model/SourceResponse.dart';
 
+// ignore: must_be_immutable
 class SourceName extends StatelessWidget {
   Source source;
   bool isSelected;

@@ -9,7 +9,11 @@ class AppStyles{
       fontSize: 16,
       fontWeight: FontWeight.bold
   );
-
+  static  TextStyle bold24black=GoogleFonts.inter(
+      color: AppColors.blackColor,
+      fontSize: 24,
+      fontWeight: FontWeight.bold
+  );
   static  TextStyle medium24Black=GoogleFonts.inter(
       color: AppColors.blackColor,
       fontSize: 24,
@@ -26,11 +30,11 @@ class AppStyles{
       fontWeight: FontWeight.w500
   );
 
-  // static  TextStyle bold24white=GoogleFonts.inter(
-  //     color: AppColors.whiteColor,
-  //     fontSize: 24,
-  //     fontWeight: FontWeight.bold
-  // );
+  static  TextStyle bold20white=GoogleFonts.inter(
+      color: AppColors.whiteColor,
+      fontSize: 20,
+      fontWeight: FontWeight.bold
+  );
   // static  TextStyle medium16white=GoogleFonts.inter(
   //     color: AppColors.whiteColor,
   //     fontSize: 16,

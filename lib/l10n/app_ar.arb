@@ -1,3 +1,14 @@
 {
-"home": "الرئيسية"
+  "go_to_home": "اذهب للرئيسية",
+  "theme": "الثيم",
+  "dark": "داكن",
+  "light": "فاتح",
+  "language": "اللغة",
+  "english": "إنجليزي",
+  "arabic": "عربي",
+  "home": "الرئيسية",
+  "view_full_article": "عرض المقال كامل",
+  "good_morning": "صباح الخير",
+  "here_is_some_news_for_you": "إليك بعض الأخبار",
+  "view_all": "عرض الكل"
 }

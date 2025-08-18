@@ -15,6 +15,7 @@ class AppTheme{
       )
     ),
       textTheme: TextTheme(
+        bodyLarge:AppStyles.medium14white ,
       labelLarge:AppStyles.bold16black,
       labelSmall: AppStyles.medium12Grey,
       labelMedium:  AppStyles.medium14Black,
@@ -35,6 +36,7 @@ class AppTheme{
           )
       ),
     textTheme: TextTheme(
+      bodyLarge:AppStyles.medium14Black,
       labelLarge:AppStyles.bold16white,
       labelSmall: AppStyles.medium14white,
       labelMedium:  AppStyles.medium12Grey,
