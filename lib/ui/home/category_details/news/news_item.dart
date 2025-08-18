@@ -1,10 +1,10 @@
+
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:news_app/utils/app_colors.dart';
-import 'package:timeago/timeago.dart' as timeago;
-
 import '../../../../model/NewsResponse.dart';
 
+// ignore: must_be_immutable
 class NewsItem extends StatelessWidget {
    NewsItem({super.key,required this.news});
    News news;
@@ -51,15 +51,33 @@ class NewsItem extends StatelessWidget {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              Flexible(child: Text('By : ${news.author ?? ""}', overflow: TextOverflow.ellipsis , maxLines: 1 , softWrap: true , style: Theme.of(context).textTheme.labelSmall,)),
-              Text(timeago.format(DateTime.parse(news.publishedAt ?? ''), locale: 'en')
+               Text(
+                'By : ${news.author != null
+                    ? (news.author!.length >= 10
+                    ? news.author!.substring(0, 10)
+                    : news.author!)
+                    : ""}',
+              ),
+              Text(getMinutesAgo(DateTime.parse(news.publishedAt ?? ''))
                   ,style: Theme.of(context).textTheme.labelSmall)
             ],
           )
-
         ],
       ),
 
     );
   }
+  String getMinutesAgo(DateTime dateTime){
+    final now=DateTime.now();
+    final difference=now.difference(dateTime);
+    final minutes=difference.inMinutes;
+    return '$minutes Minutes Ago';
+  }
+
+  // void showNewDeatils(BuildContext context,News news) {
+  //   showModalBottomSheet(
+  //     backgroundColor: Theme.of(context).cardColor,
+  //     context: context,
+  //       builder: (context) => NewsItemDetails(news: news),);
+  // }
 }

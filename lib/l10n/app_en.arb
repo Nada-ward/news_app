@@ -1,3 +1,18 @@
 {
-"home":"Home"
+  "go_to_home": "Go to Home",
+  "theme": "Theme",
+  "dark": "Dark",
+  "light": "Light",
+  "language": "Language",
+  "english": "English",
+  "arabic": "Arabic",
+  "home": "Home",
+  "view_full_article": "View Full Article",
+ "good_morning": "Good Morning",
+ "here_is_some_news_for_you": "Here is some news for you",
+ "view_all": "View All"
+
+
+
+
 }
